@@ -10,10 +10,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import top.ribs.scguns.common.item.acgun.AbyssalGunItem;
-import top.ribs.scguns.common.item.acgun.AcidGunItem;
-import top.ribs.scguns.common.item.acgun.ForlornGunItem;
-import top.ribs.scguns.common.item.acgun.RadioactiveGunItem;
+import top.ribs.scguns.common.item.acgun.*;
 import top.ribs.scguns.init.ModEffects;
 import top.ribs.scguns.init.ModSounds;
 import top.ribs.scguns.item.AmmoItem;
@@ -29,7 +26,7 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, MOD_ID);
 
-    //public static final Rarity RARITY_CANDY = Rarity.create("scguns_alexscaves:candy", ChatFormatting.PINK);
+    public static final Rarity RARITY_CANDY = Rarity.create("scguns_alexscaves:candy", ChatFormatting.LIGHT_PURPLE);
     //public static final Rarity RARITY_MAGNETIC = Rarity.create("scguns_alexscaves:magnetic", ChatFormatting.DARK_RED);
     //public static final Rarity RARITY_PRIMORDIAL = Rarity.create("scguns_alexscaves:primordial", style -> style.withColor(0xff9b682a));
     public static final Rarity RARITY_RADIOACTIVE = Rarity.create("scguns_alexscaves:radioactive", ChatFormatting.DARK_GREEN);
@@ -231,6 +228,17 @@ public class ModItems {
             () -> new ForlornGunItem(
                     new Item.Properties().stacksTo(1).durability(1500).rarity(RARITY_FORLORN),
                     "guano_cannon", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+    public static final RegistryObject<AnimatedGunItem> CANDY_DEVICE = ITEMS.register("candy_device",
+            () -> new CandyGunItem(
+                    new Item.Properties().stacksTo(1).durability(1500).rarity(RARITY_CANDY),
+                    "candy_device", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
                     ModSounds.RELOAD_END.get(),           // Reload sound end
