@@ -4,7 +4,12 @@
       "size": 1.0,
       "yOffset": 4.7,
       "zOffset": -7.5,
-      "textureLocation": "muzzle_flash_3"
+      "textureLocation": "muzzle_flash_3",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:fallout",
+      "particleCount": 7,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -32,7 +37,7 @@
     "spread": 2.0,
     "advantage": "scguns:none",
     "damage": 9.0,
-    "ejectsCasing": false,
+    "ejectsCasing": true,
     "gravity": false,
     "item": "scguns_alexscaves:uranium_cell",
     "casingType": "scguns:empty_cell",

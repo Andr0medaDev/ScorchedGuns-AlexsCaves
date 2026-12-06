@@ -4,7 +4,12 @@
       "size": 1.0,
       "yOffset": 4.7,
       "zOffset": -7.5,
-      "textureLocation": "muzzle_flash_3"
+      "textureLocation": "muzzle_flash_3",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:acid_bubble",
+      "particleCount": 2,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -35,8 +40,6 @@
     "ejectsCasing": false,
     "gravity": false,
     "item": "scguns_alexscaves:acid_tank",
-    "casingType": "scguns:empty_cell",
-    "casingParticle": "scguns:iron_casing",
     "life": 45,
     "size": 0.05,
     "speed": 9.5,
@@ -53,7 +56,7 @@
     "reloadByproduct": "scguns:empty_tank",
     "byproductChance": 0.55,
     "reloadTimer": 125,
-    "reloadType": "scguns:mag_fed"
+    "reloadType": "scguns:single_item"
   },
   "sounds": {
     "cock": "scguns:item.pistol.cock",

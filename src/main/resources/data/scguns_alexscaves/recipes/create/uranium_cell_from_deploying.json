@@ -1,0 +1,72 @@
+{
+  "type": "create:sequenced_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredient": {
+    "item": "scguns:empty_cell"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "item": "scguns_alexscaves:uranium_cell"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        },
+        [
+          {
+            "item": "alexscaves:uranium_shard"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        },
+        [
+          {
+            "item": "scguns_alexscaves:brass_bullet"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        }
+      ],
+      "results": [
+        {
+          "item": "scguns_alexscaves:unfinished_uranium_cell"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "scguns_alexscaves:unfinished_uranium_cell"
+  }
+}

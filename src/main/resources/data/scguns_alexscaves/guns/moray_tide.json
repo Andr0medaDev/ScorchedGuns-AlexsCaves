@@ -16,7 +16,6 @@
     "meleeDamage": 2.5,
     "meleeCooldownTicks": 20,
     "hotBarrelRate": 14,
-    "enableGunLight": false,
     "isSilenced": true
   },
   "modules": {
@@ -27,7 +26,6 @@
     }
   },
   "projectile": {
-    "energyUse": 35.0,
     "alwaysSpread": true,
     "recoilAngle": 2.25,
     "recoilKick": 1.25,
@@ -39,7 +37,7 @@
     "damageFalloffEnd": 50.0,
     "damageFalloffMinMultiplier": 0.65,
     "damage": 11.0,
-    "ejectsCasing": true,
+    "ejectsCasing": false,
     "gravity": false,
     "item": "scguns:frog_dart",
     "life": 45,

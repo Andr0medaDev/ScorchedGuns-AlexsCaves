@@ -1,0 +1,70 @@
+{
+  "display": {
+    "flash": {
+      "size": 2.0,
+      "yOffset": 4.7,
+      "zOffset": -20.0,
+      "textureLocation": "muzzle_flash_tectonic",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:tephra_small",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
+    }
+  },
+  "general": {
+    "weaponType": "special",
+    "fireMode": "scguns:semi_automatic",
+    "gripType": "scguns:mini_gun_3",
+    "baseGripType": "scguns:mini_gun_3",
+    "rate": 5,
+    "meleeDamage": 10.5,
+    "meleeReach": 4.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 100
+  },
+  "modules": {
+    "attachments": {
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 5.5,
+      "zOffset": 0.75
+    }
+  },
+  "projectile": {
+    "alwaysSpread": false,
+    "spread": 1.0,
+    "recoilAngle": 5.0,
+    "recoilKick": 2.0,
+    "advantage": "scguns:none",
+    "damageFalloffStart": 30.0,
+    "damageFalloffEnd": 70.0,
+    "damageFalloffMinMultiplier": 0.55,
+    "damage": 20.0,
+    "ejectsCasing": true,
+    "gravity": false,
+    "visible": true,
+    "item": "scguns_alexscaves:tectonic_round",
+    "casingType": "scguns:small_iron_casing",
+    "life": 45,
+    "size": 0.05,
+    "speed": 3.0,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 3,
+    "reloadItem": "scguns_alexscaves:tectonic_round",
+    "reloadTimer": 125,
+    "reloadType": "scguns:manual"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.flamethrower.fire_2",
+    "fire": "scguns:item.flamethrower.fire_2",
+    "preFire": "scguns:item.flamethrower.pre_fire",
+    "reload": "scguns:item.flamethrower.reload",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

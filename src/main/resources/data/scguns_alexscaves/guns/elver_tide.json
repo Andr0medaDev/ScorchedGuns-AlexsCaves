@@ -37,8 +37,6 @@
     "ejectsCasing": false,
     "gravity": false,
     "item": "scguns:needle",
-    "casingType": "scguns:empty_cell",
-    "casingParticle": "scguns:iron_casing",
     "life": 45,
     "size": 0.05,
     "speed": 9.5,

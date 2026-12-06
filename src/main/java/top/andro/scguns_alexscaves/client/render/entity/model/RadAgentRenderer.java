@@ -27,7 +27,7 @@ import static top.andro.scguns_alexscaves.SCGunsAC.MOD_ID;
 
 public class RadAgentRenderer extends GeoEntityRenderer<RadAgentEntity> {
 
-    private static final ResourceLocation GLOW = ResourceLocation.fromNamespaceAndPath(MOD_ID,"textures/entity/rad_agent_glow.png");
+    //private static final ResourceLocation GLOW = ResourceLocation.fromNamespaceAndPath(MOD_ID,"textures/entity/rad_agent_glow.png");
 
     public RadAgentRenderer(EntityRendererProvider.Context context) {
         super(context, new RadAgentModel());

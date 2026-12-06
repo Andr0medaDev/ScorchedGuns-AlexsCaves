@@ -16,16 +16,4 @@ public class AbyssalGunItem extends AnimatedUnderWaterGunItem {
     public AbyssalGunItem(Properties properties, String path, SoundEvent reloadSoundMagOut, SoundEvent reloadSoundMagIn, SoundEvent reloadSoundEnd, SoundEvent boltPullSound, SoundEvent boltReleaseSound, float v) {
         super(properties, path, reloadSoundMagOut, reloadSoundMagIn, reloadSoundEnd, boltPullSound, boltReleaseSound);
     }
-
-    @Override
-    public void inventoryTick(ItemStack stack, Level level, Entity entity, int i, boolean held) {
-        super.inventoryTick(stack, level, entity, i, held);
-        if (!level.isClientSide && entity instanceof LivingEntity living && !(living instanceof Player player && player.isCreative())) {
-            if (!living.hasEffect(ACEffectRegistry.DEEPSIGHT.get())) {
-                MobEffectInstance instance = new MobEffectInstance(ACEffectRegistry.DEEPSIGHT.get(), 1800);
-                living.addEffect(instance);
-                AlexsCaves.sendMSGToAll(new UpdateEffectVisualityEntityMessage(entity.getId(), entity.getId(), 0, instance.getDuration()));
-            }
-        }
-    }
 }

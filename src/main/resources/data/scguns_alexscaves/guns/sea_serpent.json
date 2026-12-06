@@ -22,15 +22,14 @@
     "meleeDamage": 3.5,
     "meleeReach": 4.0,
     "meleeCooldownTicks": 20,
-    "enableGunLight": false,
     "isSilenced": true
   },
   "modules": {
     "attachments": {
       "scope": {
-        "size": 0.825,
-        "yOffset": 5.75,
-        "zOffset": 3.5
+        "size": 1.0,
+        "yOffset": 6.5,
+        "zOffset": 2.0
       }
     },
     "zoom": {
@@ -40,7 +39,6 @@
     }
   },
   "projectile": {
-    "energyUse": 50.0,
     "alwaysSpread": true,
     "spread": 0.0,
     "recoilAngle": 6.0,

@@ -12,7 +12,7 @@
       "item": "scguns:firing_unit"
     },
     "gun_internal_2": {
-      "item": "alexscaves:polymer_plate"
+      "item": "scguns:gun_parts"
     },
     "gun_top_internal_2": {
       "item": "scguns_alexscaves:polymer_gun_frame"
@@ -27,7 +27,7 @@
       "item": "alexscaves:polymer_plate"
     },
     "gun_magazine": {
-      "item": "scguns_alexscaves:acid_tank"
+      "item": "scguns:empty_tank"
     }
   }
 }

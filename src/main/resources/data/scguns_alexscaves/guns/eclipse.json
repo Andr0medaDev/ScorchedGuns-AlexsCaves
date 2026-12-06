@@ -26,9 +26,9 @@
   "modules": {
     "attachments": {
       "scope": {
-        "size": 0.8,
-        "yOffset": 5.9,
-        "zOffset": 5.2
+        "size": 1.0,
+        "yOffset": 7.0,
+        "zOffset": -2.0
       }
     },
     "zoom": {
@@ -57,7 +57,7 @@
     "maxAmmo": 50,
     "reloadItem": "alexscaves:pure_darkness",
     "reloadTimer": 125,
-    "reloadType": "scguns:mag_fed"
+    "reloadType": "scguns:single_item"
   },
   "sounds": {
     "cock": "scguns:item.pistol.cock",

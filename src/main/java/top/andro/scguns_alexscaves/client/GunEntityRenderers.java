@@ -18,5 +18,7 @@ public class GunEntityRenderers {
         event.registerEntityRenderer(ModEntities.WATER_BUCKET_PROJECTILE.get(), ProjectileRenderer::new);
         event.registerEntityRenderer(ModEntities.MAGIC_PROJECTILE.get(), ProjectileRenderer::new);
         event.registerEntityRenderer(ModEntities.GUANO_PROJECTILE.get(), ProjectileRenderer::new);
+        event.registerEntityRenderer(ModEntities.AMBER_PROJECITLE.get(), ProjectileRenderer::new);
+        event.registerEntityRenderer(ModEntities.TECTONIC_PROJECITLE.get(), ProjectileRenderer::new);
     }
 }

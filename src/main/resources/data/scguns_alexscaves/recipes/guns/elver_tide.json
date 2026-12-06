@@ -12,7 +12,7 @@
       "item": "scguns:rapid_firing_unit"
     },
     "gun_internal_2": {
-      "item": "scguns_alexscaves:baric_alloy"
+      "item": "scguns:gun_parts"
     },
     "gun_top_internal_2": {
       "item": "scguns_alexscaves:baric_alloy_gun_frame"
@@ -24,7 +24,7 @@
       "item": "scguns:gun_grip"
     },
     "gun_barrel_1": {
-      "tag": "minecraft:planks"
+      "item": "scguns_alexscaves:baric_alloy"
     },
     "gun_magazine": {
       "item": "scguns:gun_magazine"

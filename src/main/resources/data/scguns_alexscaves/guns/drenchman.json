@@ -1,0 +1,76 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.5,
+      "yOffset": 4.7,
+      "zOffset": -11.0,
+      "textureLocation": "muzzle_flash_abyssal"
+    }
+  },
+  "general": {
+    "weaponType": "rifle",
+    "fireMode": "scguns:burst",
+    "burstAmount": 4,
+    "burstCooldown": 7,
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:two_handed",
+    "rate": 4,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 14,
+    "enableGunLight": false,
+    "isSilenced": true
+  },
+  "modules": {
+    "attachments": {
+      "barrel": {
+        "scale": 0.0
+      },
+      "stock": {
+        "scale": 0.0
+      },
+      "magazine": {
+        "scale": 0.0
+      },
+      "underBarrel": {
+        "scale": 0.0
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 8.0,
+      "zOffset": 0.75
+    }
+  },
+  "projectile": {
+    "energyUse": 40.0,
+    "alwaysSpread": true,
+    "recoilAngle": 2.5,
+    "recoilKick": 1.25,
+    "spread": 2.0,
+    "advantage": "scguns:none",
+    "damage": 7.5,
+    "ejectsCasing": false,
+    "gravity": false,
+    "item": "scguns:needle",
+    "life": 45,
+    "size": 0.05,
+    "speed": 9.5,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 24,
+    "reloadItem": "scguns:needle",
+    "reloadTimer": 125,
+    "reloadType": "scguns:mag_fed"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.iron_rifle.fire",
+    "fire": "scguns:item.iron_rifle.fire",
+    "reload": "scguns:item.gauss.reload",
+    "silencedFire": "scguns:item.iron_rifle.fire",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

@@ -49,9 +49,6 @@ public class RadAgentModel extends GeoModel<RadAgentEntity> {
         }
 
         if (arms != null && waist != null) {
-
-            //if (animationState.isCurrentAnimation(IDLE_ALERT) || animationState.isCurrentAnimation(WALK_ALERT) || animationState.isCurrentAnimation(SHOOT))
-            //{
             arms.setRotX(((entityData.headPitch()) * Mth.DEG_TO_RAD)* 1f);
             arms.setRotY(((entityData.netHeadYaw()) * Mth.DEG_TO_RAD)* 0.5f);
 
@@ -59,7 +56,6 @@ public class RadAgentModel extends GeoModel<RadAgentEntity> {
             waist.setRotY(((entityData.netHeadYaw()) * Mth.DEG_TO_RAD)* 0.5f);
 
             if (head != null) {
-                //cancel out effects of waist moving with head
                 float wX = waist.getRotX();
                 float wY = waist.getRotY();
 
@@ -69,11 +65,6 @@ public class RadAgentModel extends GeoModel<RadAgentEntity> {
                 head.setRotX(hX-wX);
                 head.setRotY(hY-wY);
             }
-            //} else {
-            //    arms.setRotX(0);
-            //    arms.setRotY(0);
-            //    waist.setRotX(0);
-            //}
         }
     }
 }

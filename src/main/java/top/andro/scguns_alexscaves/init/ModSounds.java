@@ -29,6 +29,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> TRAPDOOR_CLOSE = register("item.trapdoor.close");
     public static final RegistryObject<SoundEvent> SCREW = register("item.gun_rustle.screw");
     public static final RegistryObject<SoundEvent> BEACON_ACTIVATE = register("item.beacon.activate");
+    public static final RegistryObject<SoundEvent> BEACON_DEACTIVATE = register("item.beacon.deactivate");
     public static final RegistryObject<SoundEvent> BEACON_AMBIENT = register("item.beacon.ambient");
 
     public static void register(IEventBus eventbus) {SOUNDS.register(eventbus);}

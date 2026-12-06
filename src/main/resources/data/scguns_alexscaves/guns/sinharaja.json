@@ -1,0 +1,62 @@
+{
+  "display": {
+  },
+  "general": {
+    "weaponType": "special",
+    "fireMode": "scguns:semi_automatic",
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:two_handed",
+    "rate": 17,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 37,
+    "isSilenced": true,
+    "enableGunLight": false
+  },
+  "modules": {
+    "attachments": {
+      "scope": {
+        "size": 0.7,
+        "yOffset": 6.4,
+        "zOffset": 3.0
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 6.625,
+      "zOffset": 0.75
+    }
+  },
+  "projectile": {
+    "recoilAngle": 1.25,
+    "recoilKick": 0.25,
+    "spread": 1.0,
+    "advantage": "scguns:none",
+    "damageFalloffStart": 20.0,
+    "damageFalloffEnd": 50.0,
+    "damageFalloffMinMultiplier": 0.65,
+    "damage": 10.0,
+    "ejectsCasing": false,
+    "gravity": true,
+    "item": "alexscaves:limestone_spear",
+    "life": 20,
+    "size": 0.1,
+    "speed": 13.0,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 8,
+    "reloadItem": "alexscaves:limestone_spear",
+    "reloadTimer": 125,
+    "reloadType": "scguns:mag_fed"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns_alexscaves:item.abyssal_rifle.fire",
+    "fire": "scguns_alexscaves:item.abyssal_rifle.fire",
+    "reload": "scguns:item.gauss.reload",
+    "silencedFire": "scguns_alexscaves:item.abyssal_rifle.fire",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

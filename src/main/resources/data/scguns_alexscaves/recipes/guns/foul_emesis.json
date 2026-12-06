@@ -30,7 +30,7 @@
       "item": "scguns:gun_parts"
     },
     "gun_magazine": {
-      "item": "scguns_alexscaves:acid_tank"
+      "item": "scguns:empty_tank"
     }
   }
 }

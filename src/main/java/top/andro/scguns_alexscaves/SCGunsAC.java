@@ -1,5 +1,6 @@
 package top.andro.scguns_alexscaves;
 
+import com.github.alexmodguy.alexscaves.server.block.ACBlockRegistry;
 import com.github.alexmodguy.alexscaves.server.item.ACItemRegistry;
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
@@ -22,6 +23,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 import top.andro.scguns_alexscaves.client.SCACClientHandler;
 //import top.andro.scguns_alexscaves.client.particle.GuanoParticle;
+import top.andro.scguns_alexscaves.client.particle.GuanoItemParticle;
 import top.andro.scguns_alexscaves.client.particle.MagicImpactParticle;
 import top.andro.scguns_alexscaves.client.particle.MagicParticle;
 import top.andro.scguns_alexscaves.common.entity.projectile.*;
@@ -63,7 +65,9 @@ public class SCGunsAC
 
                     "halibut_cannon", "sea_serpent", "elver_tide", "moray_tide", "mahi", "neptunes_bounty",
 
-                    "ebony_ivory", "dragonfly", "eclipse", "redstone_repeater", "sauron", "guano_cannon"
+                    "ebony_ivory", "dragonfly", "eclipse", "redstone_repeater", "sauron", "guano_cannon",
+
+                    "sinharaja", "bane", "ribber"
             ));
         });
     }
@@ -73,6 +77,7 @@ public class SCGunsAC
         GunTierRegistry.register("irradiated", 6, "atomic_gun_tier", 4);
         GunTierRegistry.register("brined_legion", 4, "abyssal_gun_tier", 3);
         GunTierRegistry.register("whisperers", 4, "forlorn_gun_tier", 5);
+        GunTierRegistry.register("primitive", 4, "primordial_gun_tier", 5);
 
         ProjectileManager.getInstance().registerFactory(ModItems.URANIUM_CELL.get(), (worldIn, entity, weapon, item, modifiedGun) ->
                 new UraniumCellProjectileEntity(ModEntities.URANIUM_CELL_PROJECTILE.get(), worldIn, entity, weapon, item, modifiedGun));
@@ -82,8 +87,12 @@ public class SCGunsAC
                 new WaterBucketProjectileEntity(ModEntities.WATER_BUCKET_PROJECTILE.get(), worldIn, entity, weapon, item, modifiedGun));
         ProjectileManager.getInstance().registerFactory(ACItemRegistry.PURE_DARKNESS.get(), (worldIn, entity, weapon, item, modifiedGun) ->
                 new MagicProjectileEntity(ModEntities.MAGIC_PROJECTILE.get(), worldIn, entity, weapon, item, modifiedGun));
-        ProjectileManager.getInstance().registerFactory(ACItemRegistry.GUANO.get(), (worldIn, entity, weapon, item, modifiedGun) ->
+        ProjectileManager.getInstance().registerFactory(ACBlockRegistry.GUANO_BLOCK.get().asItem(), (worldIn, entity, weapon, item, modifiedGun) ->
                 new GuanoProjectileEntity(ModEntities.GUANO_PROJECTILE.get(), worldIn, entity, weapon, item, modifiedGun));
+        ProjectileManager.getInstance().registerFactory(ACItemRegistry.AMBER_CURIOSITY.get(), (worldIn, entity, weapon, item, modifiedGun) ->
+                new AmberProjectileEntity(ModEntities.AMBER_PROJECITLE.get(), worldIn, entity, weapon, item, modifiedGun));
+        ProjectileManager.getInstance().registerFactory(ModItems.TECTONIC_ROUND.get(), (worldIn, entity, weapon, item, modifiedGun) ->
+                new TectonicRoundProjectileEntity(ModEntities.TECTONIC_PROJECITLE.get(), worldIn, entity, weapon, item, modifiedGun));
 
     }
 
@@ -117,6 +126,7 @@ public class SCGunsAC
         public static void registerParticleProvider(RegisterParticleProvidersEvent event) {
             event.registerSpriteSet(ModParticleTypes.MAGIC_SMALL.get(), MagicParticle.Provider::new);
             event.registerSpriteSet(ModParticleTypes.MAGIC_IMPACT.get(), MagicImpactParticle.Provider::new);
+            event.registerSpriteSet(ModParticleTypes.GUANO_ITEM.get(), GuanoItemParticle.Provider::new);
         }
     }
 }

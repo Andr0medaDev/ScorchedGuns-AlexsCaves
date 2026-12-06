@@ -26,7 +26,7 @@
   "modules": {
     "attachments": {
       "scope": {
-        "size": 0.825,
+        "size": 1.0,
         "yOffset": 5.75,
         "zOffset": 3.5
       }

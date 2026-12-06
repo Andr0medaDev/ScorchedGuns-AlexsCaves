@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 4.7,
       "zOffset": -6.5,
-      "textureLocation": "muzzle_flash_abyssal"
+      "textureLocation": "muzzle_flash_abyssal",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:bio_pop",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -12,8 +17,8 @@
     "fireMode": "scguns:burst",
     "burstAmount": 3,
     "burstCooldown": 10,
-    "gripType": "scguns:mini_gun_2",
-    "baseGripType": "scguns:mini_gun_2",
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:two_handed",
     "rate": 4,
     "meleeDamage": 2.5,
     "meleeCooldownTicks": 20,
@@ -52,7 +57,7 @@
     "maxAmmo": 12,
     "reloadItem": "minecraft:water_bucket",
     "reloadByproduct": "minecraft:bucket",
-    "byproductChance": 0.55,
+    "byproductChance": 0.65,
     "reloadTimer": 125,
     "reloadType": "scguns:single_item"
   },

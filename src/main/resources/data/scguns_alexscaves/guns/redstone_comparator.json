@@ -1,0 +1,59 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.5,
+      "yOffset": 4.7,
+      "zOffset": -10.0,
+      "textureLocation": "muzzle_flash_9"
+    }
+  },
+  "general": {
+    "weaponType": "pistol",
+    "fireMode": "scguns:automatic",
+    "gripType": "scguns:one_handed",
+    "baseGripType": "scguns:one_handed",
+    "rate": 8,
+    "meleeDamage": 1.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 14,
+    "criticalChance": 0.05
+
+  },
+  "modules": {
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 5.625,
+      "zOffset": 1.0
+    }
+  },
+  "projectile": {
+    "alwaysSpread": false,
+    "recoilAngle": 2.75,
+    "recoilKick": 1.0,
+    "spread": 2.5,
+    "advantage": "scguns:none",
+    "damage": 14.0,
+    "ejectsCasing": false,
+    "gravity": false,
+    "item": "minecraft:redstone_block",
+    "life": 45,
+    "size": 0.05,
+    "speed": 9.5,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 8,
+    "reloadItem": "minecraft:redstone_block",
+    "reloadTimer": 125,
+    "reloadType": "scguns:single_item"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.laser.fire_2",
+    "fire": "scguns:item.laser.fire_2",
+    "reload": "scguns:item.pistol.reload",
+    "flyby": "scguns:bullet.flyby1"
+  }
+
+}

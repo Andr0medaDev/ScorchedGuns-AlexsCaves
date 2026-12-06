@@ -31,7 +31,8 @@ public class ModItems {
 
     //public static final Rarity RARITY_CANDY = Rarity.create("scguns_alexscaves:candy", ChatFormatting.PINK);
     //public static final Rarity RARITY_MAGNETIC = Rarity.create("scguns_alexscaves:magnetic", ChatFormatting.DARK_RED);
-    //public static final Rarity RARITY_PRIMORDIAL = Rarity.create("scguns_alexscaves:primordial", style -> style.withColor(0xff9b682a));
+    public static final Rarity RARITY_PRIMORDIAL = Rarity.create("scguns_alexscaves:primordial", style -> style.withColor(0xff9b682a));
+    public static final Rarity RARITY_TECTONIC = Rarity.create("scguns_alexscaves:tectonic", style -> style.withColor(0xffe00000));
     public static final Rarity RARITY_RADIOACTIVE = Rarity.create("scguns_alexscaves:radioactive", ChatFormatting.DARK_GREEN);
     public static final Rarity RARITY_ACIDIC = Rarity.create("scguns_alexscaves:acidic", ChatFormatting.GREEN);
     public static final Rarity RARITY_ABYSSAL = Rarity.create("scguns_alexscaves:abyssal", ChatFormatting.DARK_BLUE);
@@ -118,19 +119,30 @@ public class ModItems {
                     0.001F)
     );
     public static final RegistryObject<AnimatedGunItem> SEA_SERPENT = ITEMS.register("sea_serpent",
-            () -> new AnimatedAirGunItem(
+            () -> new AbyssalGunItem(
                     new Item.Properties().stacksTo(1).durability(1000).rarity(RARITY_ABYSSAL),
                     "sea_serpent", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
                     ModSounds.RELOAD_END.get(),           // Reload sound end
                     ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
-                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
-                    )
+                    ModSounds.COPPER_GUN_JAM.get(),    // Ejector sound release
+                    0.001F)
+    );
+    public static final RegistryObject<AnimatedGunItem> DRENCHMAN = ITEMS.register("drenchman",
+            () -> new AbyssalGunItem(
+                    new Item.Properties().stacksTo(1).durability(950).rarity(RARITY_ABYSSAL),
+                    "drenchman", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get(),    // Ejector sound release
+                    0.001F)
     );
     public static final RegistryObject<AnimatedGunItem> ELVER_TIDE = ITEMS.register("elver_tide",
             () -> new AnimatedAirGunItem(
-                    new Item.Properties().stacksTo(1).durability(1000).rarity(RARITY_ABYSSAL),
+                    new Item.Properties().stacksTo(1).durability(950).rarity(RARITY_ABYSSAL),
                     "elver_tide", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
@@ -140,15 +152,15 @@ public class ModItems {
                     )
     );
     public static final RegistryObject<AnimatedGunItem> MORAY_TIDE = ITEMS.register("moray_tide",
-            () -> new AnimatedAirGunItem(
-                    new Item.Properties().stacksTo(1).durability(950).rarity(RARITY_ABYSSAL),
+            () -> new AbyssalGunItem(
+                    new Item.Properties().stacksTo(1).durability(100).rarity(RARITY_ABYSSAL),
                     "moray_tide", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
                     ModSounds.RELOAD_END.get(),           // Reload sound end
                     ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
-                    ModSounds.COPPER_GUN_JAM.get()   // Ejector sound release
-                    )
+                    ModSounds.COPPER_GUN_JAM.get(),   // Ejector sound release
+                    0.001F)
     );
     public static final RegistryObject<AnimatedGunItem> MAHI = ITEMS.register("mahi",
             () -> new AnimatedAirGunItem(
@@ -183,10 +195,32 @@ public class ModItems {
                     ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
             )
     );
+    public static final RegistryObject<AnimatedGunItem> FORLORN_PISTOL = ITEMS.register("forlorn_pistol",
+            () -> new AnimatedDualWieldGunItem(
+                    new Item.Properties().stacksTo(1).durability(1200).rarity(RARITY_FORLORN),
+                    "forlorn_pistol", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
     public static final RegistryObject<AnimatedGunItem> DRAGONFLY = ITEMS.register("dragonfly",
             () -> new ForlornGunItem(
                     new Item.Properties().stacksTo(1).durability(1600).rarity(RARITY_FORLORN),
                     "dragonfly", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+    public static final RegistryObject<AnimatedGunItem> DREADFIRE = ITEMS.register("dreadfire",
+            () -> new ForlornGunItem(
+                    new Item.Properties().stacksTo(1).durability(1400).rarity(RARITY_FORLORN),
+                    "dreadfire", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
                     ModSounds.RELOAD_END.get(),           // Reload sound end
@@ -216,6 +250,17 @@ public class ModItems {
                     ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
             )
     );
+    public static final RegistryObject<AnimatedGunItem> REDSTONE_COMPARATOR = ITEMS.register("redstone_comparator",
+            () -> new ForlornGunItem(
+                    new Item.Properties().stacksTo(1).durability(1000).rarity(RARITY_FORLORN),
+                    "redstone_comparator", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
     public static final RegistryObject<AnimatedGunItem> SAURON = ITEMS.register("sauron",
             () -> new ForlornGunItem(
                     new Item.Properties().stacksTo(1).durability(1600).rarity(RARITY_FORLORN),
@@ -238,9 +283,56 @@ public class ModItems {
                     ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
             )
     );
+    //PRIMORDIAL
+    public static final RegistryObject<AnimatedGunItem> SINHARAJA = ITEMS.register("sinharaja",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(850).rarity(RARITY_PRIMORDIAL),
+                    "sinharaja", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+    public static final RegistryObject<AnimatedGunItem> BANE = ITEMS.register("bane",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(950).rarity(RARITY_PRIMORDIAL),
+                    "bane", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+
+    public static final RegistryObject<AnimatedGunItem> RIBBER = ITEMS.register("ribber",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(2400).rarity(RARITY_TECTONIC),
+                    "ribber", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+    public static final RegistryObject<AnimatedGunItem> TREMORS = ITEMS.register("tremors",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(2400).rarity(RARITY_TECTONIC),
+                    "tremors", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
 
     //AMMO
     public static final RegistryObject<Item> URANIUM_CELL = ITEMS.register("uranium_cell", () -> new AmmoItem(new Item.Properties()));
+    public static final RegistryObject<Item> TECTONIC_ROUND = ITEMS.register("tectonic_round", () -> new AmmoItem(new Item.Properties()));
     public static final RegistryObject<Item> BRASS_BULLET = ITEMS.register("brass_bullet", () -> new AmmoItem(new Item.Properties()));
     public static final RegistryObject<Item> ACIDIC_SOLUTION = ITEMS.register("acidic_solution", () -> new Item(new Item.Properties()));
     //public static final RegistryObject<Item> ANTHRALITE_SPEAR = REGISTER.register("anthralite_spear", () -> new TridentItem(new Item.Properties().stacksTo(1)));
@@ -251,10 +343,12 @@ public class ModItems {
                     new MobEffectInstance(MobEffects.WEAKNESS, 100, 0),
                     new MobEffectInstance(ModEffects.SULFUR_POISONING.get(), 150, 0)));
 
+    public static final RegistryObject<Item> UNFINISHED_URANIUM_CELL = ITEMS.register("unfinished_uranium_cell", () -> new Item(new Item.Properties()));
+
     //BLUEPRINTS
-    public static final RegistryObject<Item> ATOMIC_BLUEPRINT = ITEMS.register("atomic_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1)));
-    public static final RegistryObject<Item> ABYSSAL_BLUEPRINT = ITEMS.register("abyssal_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1)));
-    public static final RegistryObject<Item> FORLORN_BLUEPRINT = ITEMS.register("forlorn_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> ATOMIC_BLUEPRINT = ITEMS.register("atomic_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1).rarity(RARITY_RADIOACTIVE)));
+    public static final RegistryObject<Item> ABYSSAL_BLUEPRINT = ITEMS.register("abyssal_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1).rarity(RARITY_ABYSSAL)));
+    public static final RegistryObject<Item> FORLORN_BLUEPRINT = ITEMS.register("forlorn_blueprint", () -> new BlueprintItem(new Item.Properties().stacksTo(1).rarity(RARITY_FORLORN)));
 
     //SPAWN EGGS
     public static final RegistryObject<Item> RAD_AGENT_SPAWN_EGG = ITEMS.register("rad_agent_spawn_egg", () -> new ForgeSpawnEggItem(ModEntities.RAD_AGENT, 0xe8e835, 0x007000, new Item.Properties()));

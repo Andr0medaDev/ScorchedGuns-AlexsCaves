@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 5.25,
       "zOffset": -15.5,
-      "textureLocation": "muzzle_flash_3"
+      "textureLocation": "muzzle_flash_3",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:fallout",
+      "particleCount": 5,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {

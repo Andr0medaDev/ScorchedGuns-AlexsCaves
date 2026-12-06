@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 4.7,
       "zOffset": -17.0,
-      "textureLocation": "muzzle_flash_abyssal"
+      "textureLocation": "muzzle_flash_abyssal",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:bio_pop",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -40,8 +45,6 @@
     "ejectsCasing": true,
     "gravity": false,
     "item": "minecraft:water_bucket",
-    "casingType": "scguns:empty_cell",
-    "casingParticle": "scguns:iron_casing",
     "life": 45,
     "size": 0.05,
     "speed": 9.5,
@@ -51,6 +54,8 @@
     "emptyMagTimer": 10,
     "maxAmmo": 1,
     "reloadItem": "minecraft:water_bucket",
+    "reloadByproduct": "minecraft:bucket",
+    "byproductChance": 0.60,
     "reloadTimer": 125,
     "reloadType": "scguns:single_item"
   },

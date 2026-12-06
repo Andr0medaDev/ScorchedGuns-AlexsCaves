@@ -12,4 +12,5 @@ public class ModParticleTypes {
 
     public static final RegistryObject<SimpleParticleType> MAGIC_SMALL = REGISTER.register("magic_small", () -> new SimpleParticleType(true));
     public static final RegistryObject<SimpleParticleType> MAGIC_IMPACT = REGISTER.register("magic_impact", () -> new SimpleParticleType(true));
+    public static final RegistryObject<SimpleParticleType> GUANO_ITEM = REGISTER.register("guano_item", () -> new SimpleParticleType(true));
 }

@@ -16,7 +16,6 @@
       "particleCount": 15,
       "particleSpread": 0.5,
       "particleRingRadius": 0.5
-
     }
   },
   "general": {
@@ -45,11 +44,7 @@
     "life": 45,
     "size": 0.05,
     "speed": 9.5,
-    "trailLengthMultiplier": 2.0,
-    "impactEffect": "minecraft:blindness",
-    "impactEffectDuration": 250,
-    "impactEffectChance": 0.50,
-    "impactEffectAmplifier": 1
+    "trailLengthMultiplier": 2.0
   },
   "reloads": {
     "emptyMagTimer": 10,

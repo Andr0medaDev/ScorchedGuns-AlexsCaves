@@ -4,7 +4,12 @@
       "size": 1.0,
       "yOffset": 4.7,
       "zOffset": -5.6,
-      "textureLocation": "muzzle_flash_3"
+      "textureLocation": "muzzle_flash_3",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:acid_bubble",
+      "particleCount": 6,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -18,6 +23,17 @@
     "hotBarrelRate": 14
   },
   "modules": {
+    "attachments": {
+      "barrel": {
+        "scale": 0.0
+      },
+      "stock": {
+        "scale": 0.0
+      },
+      "underBarrel": {
+        "scale": 0.0
+      }
+    },
     "zoom": {
       "fovModifier": 0.6,
       "yOffset": 6.3,
@@ -38,11 +54,9 @@
     "damageFalloffMinMultiplier": 0.4,
     "advantage": "scguns:bot",
     "damage": 20.0,
-    "ejectsCasing": true,
+    "ejectsCasing": false,
     "gravity": false,
     "item": "scguns_alexscaves:acid_tank",
-    "casingType": "scguns:empty_cell",
-    "casingParticle": "scguns:iron_casing",
     "life": 45,
     "size": 0.05,
     "speed": 9.5,

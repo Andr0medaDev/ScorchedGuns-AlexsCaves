@@ -7,10 +7,10 @@
       "item": "scguns:empty_cell"
     },
     {
-      "item": "scguns_alexscaves:uranium_shard"
+      "item": "alexscaves:uranium_shard"
     },
     {
-      "tag": "scguns:stan_bullet_tips"
+      "item": "scguns_alexscaves:brass_bullet"
     }
   ],
   "result": {

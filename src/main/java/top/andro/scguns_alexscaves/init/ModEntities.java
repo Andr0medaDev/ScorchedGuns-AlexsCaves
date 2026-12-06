@@ -25,6 +25,8 @@ public class ModEntities {
     public static final RegistryObject<EntityType<WaterBucketProjectileEntity>> WATER_BUCKET_PROJECTILE = registerBasic("water_bucket_projectile", WaterBucketProjectileEntity::new);
     public static final RegistryObject<EntityType<MagicProjectileEntity>> MAGIC_PROJECTILE = registerBasic("magic_projectile", MagicProjectileEntity::new);
     public static final RegistryObject<EntityType<GuanoProjectileEntity>> GUANO_PROJECTILE = registerBasic("guano_projectile", GuanoProjectileEntity::new);
+    public static final RegistryObject<EntityType<AmberProjectileEntity>> AMBER_PROJECITLE = registerBasic("amber_projectile", AmberProjectileEntity::new);
+    public static final RegistryObject<EntityType<TectonicRoundProjectileEntity>> TECTONIC_PROJECITLE = registerBasic("tectonic_projectile", TectonicRoundProjectileEntity::new);
 
 
     public static final RegistryObject<EntityType<RadAgentEntity>> RAD_AGENT = REGISTER.register("rad_agent", () -> EntityType.Builder.of(RadAgentEntity::new, MobCategory.MONSTER)

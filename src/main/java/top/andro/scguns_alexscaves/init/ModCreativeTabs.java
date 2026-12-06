@@ -29,17 +29,26 @@ public class ModCreativeTabs {
 
                         addItemWithFullAmmo(pOutput, ModItems.HALIBUT_CANNON.get());
                         addItemWithFullAmmo(pOutput, ModItems.SEA_SERPENT.get());
+                        addItemWithFullAmmo(pOutput, ModItems.DRENCHMAN.get());
                         addItemWithFullAmmo(pOutput, ModItems.ELVER_TIDE.get());
                         addItemWithFullAmmo(pOutput, ModItems.MORAY_TIDE.get());
                         addItemWithFullAmmo(pOutput, ModItems.MAHI.get());
                         addItemWithFullAmmo(pOutput, ModItems.NEPTUNES_BOUNTY.get());
 
                         addItemWithFullAmmo(pOutput, ModItems.EBONY_IVORY.get());
+                        addItemWithFullAmmo(pOutput, ModItems.FORLORN_PISTOL.get());
                         addItemWithFullAmmo(pOutput, ModItems.DRAGONFLY.get());
+                        addItemWithFullAmmo(pOutput, ModItems.DREADFIRE.get());
                         addItemWithFullAmmo(pOutput, ModItems.ECLIPSE.get());
                         addItemWithFullAmmo(pOutput, ModItems.REDSTONE_REPEATER.get());
+                        addItemWithFullAmmo(pOutput, ModItems.REDSTONE_COMPARATOR.get());
                         addItemWithFullAmmo(pOutput, ModItems.SAURON.get());
                         addItemWithFullAmmo(pOutput, ModItems.GUANO_CANNON.get());
+
+                        addItemWithFullAmmo(pOutput, ModItems.SINHARAJA.get());
+                        addItemWithFullAmmo(pOutput, ModItems.BANE.get());
+                        addItemWithFullAmmo(pOutput, ModItems.RIBBER.get());
+                        addItemWithFullAmmo(pOutput, ModItems.TREMORS.get());
 
                         pOutput.accept(ModItems.URANIUM_CELL.get());
                         pOutput.accept(ModItems.ACID_TANK.get());

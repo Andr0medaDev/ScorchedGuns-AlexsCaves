@@ -1,0 +1,74 @@
+{
+  "display": {
+    "flash": {
+      "size": 2.0,
+      "yOffset": 4.7,
+      "zOffset": -20.0,
+      "textureLocation": "muzzle_flash_tectonic",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:amber_monolith",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
+    }
+  },
+  "general": {
+    "weaponType": "shotgun",
+    "fireMode": "scguns:pulse",
+    "fireTimer": 25,
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:two_handed",
+    "rate": 12,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 37
+  },
+  "modules": {
+    "attachments": {
+      "scope": {
+        "size": 0.7,
+        "yOffset": 6.4,
+        "zOffset": 3.0
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 7.0,
+      "zOffset": 2.5
+    }
+  },
+  "projectile": {
+    "alwaysSpread": true,
+    "projectileAmount": 30,
+    "spread": 10.0,
+    "recoilAngle": 10.0,
+    "recoilKick": 3.0,
+    "advantage": "scguns:none",
+    "damageFalloffStart": 20.0,
+    "damageFalloffEnd": 50.0,
+    "damageFalloffMinMultiplier": 0.65,
+    "damage": 27.0,
+    "ejectsCasing": false,
+    "gravity": true,
+    "item": "alexscaves:amber_curiosity",
+    "life": 20,
+    "size": 0.1,
+    "speed": 13.0,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 8,
+    "reloadItem": "alexscaves:amber_curiosity",
+    "reloadTimer": 125,
+    "reloadType": "scguns:mag_fed"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.flamethrower.fire_2",
+    "fire": "scguns:item.flamethrower.fire_2",
+    "preFire": "scguns:item.flamethrower.pre_fire",
+    "reload": "scguns:item.flamethrower.reload",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

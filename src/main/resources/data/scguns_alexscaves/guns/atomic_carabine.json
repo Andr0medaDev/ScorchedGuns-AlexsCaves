@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 4.7,
       "zOffset": -5.6,
-      "textureLocation": "muzzle_flash_3"
+      "textureLocation": "muzzle_flash_3",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:fallout",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -21,12 +26,11 @@
   "modules": {
     "attachments": {
       "barrel": {
-        "yOffset": 4.7,
-        "zOffset": -7.4
+        "scale": 0.0
       },
       "scope": {
-        "size": 0.8,
-        "yOffset": 5.9,
+        "size": 1.0,
+        "yOffset": 5.75,
         "zOffset": 5.2
       },
       "stock": {

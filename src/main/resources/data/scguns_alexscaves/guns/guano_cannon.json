@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 6.0,
       "zOffset": -15.0,
-      "textureLocation": "muzzle_flash_forlorn"
+      "textureLocation": "muzzle_flash_forlorn",
+      "spawnParticles": "true",
+      "particleType": "alexscaves:falling_guano",
+      "particleCount": 15,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
     }
   },
   "general": {
@@ -32,19 +37,19 @@
     "alwaysSpread": true,
     "recoilAngle": 1.5,
     "recoilKick": 2.25,
-    "projectileAmount": 9,
+    "projectileAmount": 4,
     "spread": 4.5,
-    "damageFalloffStart": 8.0,
-    "damageFalloffEnd": 20.0,
-    "damageFalloffMinMultiplier": 0.4,
+    "damageFalloffStart": 11.0,
+    "damageFalloffEnd": 32.0,
+    "damageFalloffMinMultiplier": 0.5,
     "advantage": "scguns:none",
     "damage": 6.5,
     "ejectsCasing": false,
     "gravity": true,
-    "item": "alexscaves:guano",
-    "life": 55,
+    "item": "alexscaves:guano_block",
+    "life": 25,
     "size": 0.05,
-    "speed": 5.5,
+    "speed": 2.5,
     "trailLengthMultiplier": 2.0,
     "impactEffect": "minecraft:nausea",
     "impactEffectDuration": 250,
@@ -54,9 +59,9 @@
   "reloads": {
     "emptyMagTimer": 10,
     "maxAmmo": 10,
-    "reloadItem": "scguns:rocket",
+    "reloadItem": "alexscaves:guano_block",
     "reloadTimer": 125,
-    "reloadType": "scguns:mag_fed"
+    "reloadType": "scguns:single_item"
   },
   "sounds": {
     "cock": "scguns:item.pistol.cock",

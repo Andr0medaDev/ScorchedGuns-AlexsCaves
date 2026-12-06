@@ -84,6 +84,14 @@
       }
     ]
   },
+  "item.forlorn_dual.fire2": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "scguns_alexscaves:item/forlorn_dual/fire2"
+      }
+    ]
+  },
   "item.forlorn_heavy.fire": {
     "subtitle": "subtitle.scguns.fire",
     "sounds": [
@@ -105,6 +113,14 @@
     "sounds": [
       {
         "name": "scguns_alexscaves:item/beacon/activate"
+      }
+    ]
+  },
+  "item.beacon.deactivate": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "scguns_alexscaves:item/beacon/deactivate"
       }
     ]
   },

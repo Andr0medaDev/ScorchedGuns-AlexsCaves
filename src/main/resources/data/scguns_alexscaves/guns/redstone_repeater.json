@@ -36,7 +36,7 @@
     "ejectsCasing": true,
     "gravity": false,
     "item": "scguns:advanced_round",
-    "casingType": "scguns:small_brass_casing",
+    "casingType": "scguns:medium_brass_casing",
     "casingParticle": "scguns:brass_casing",
     "life": 45,
     "size": 0.05,

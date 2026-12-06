@@ -30,6 +30,9 @@ public abstract class AnimatedGunItemMixin {
             case "activate":
                 player.playSound(ModSounds.BEACON_ACTIVATE.get(), 1.0F, 1.0F);
                 break;
+            case "deactivate":
+                player.playSound(ModSounds.BEACON_DEACTIVATE.get(), 1.0F, 1.0F);
+                break;
             case "ambient":
                 player.playSound(ModSounds.BEACON_AMBIENT.get(), 1.0F, 1.0F);
                 break;

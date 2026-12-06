@@ -12,6 +12,7 @@
 
   "item.scguns_alexscaves.halibut_cannon": "Halibut Cannon",
   "item.scguns_alexscaves.sea_serpent": "Sea Serpent",
+  "item.scguns_alexscaves.drenchman": "Drenchman",
   "item.scguns_alexscaves.elver_tide": "Elver Tide",
   "item.scguns_alexscaves.moray_tide": "Moray Tide",
   "item.scguns_alexscaves.mahi": "Mahi",
@@ -19,15 +20,26 @@
 
   "item.scguns_alexscaves.ebony_ivory": "Ebony & Ivory",
   "item.scguns_alexscaves.dragonfly": "Dragonfly",
+  "item.scguns_alexscaves.dreadfire": "Dreadfire",
   "item.scguns_alexscaves.eclipse": "Eclipse",
   "item.scguns_alexscaves.redstone_repeater": "Redstone Repeater",
+  "item.scguns_alexscaves.redstone_comparator": "Redstone Comparator",
   "item.scguns_alexscaves.sauron": "Sauron",
   "item.scguns_alexscaves.guano_cannon": "Guano Cannon",
+
+  "item.scguns_alexscaves.sinharaja": "Sinharaja",
+  "item.scguns_alexscaves.bane": "Bane",
+  "item.scguns_alexscaves.ribber": "Ribber",
+  "item.scguns_alexscaves.tremors": "Tremors",
+
+  "item.scguns_alexscaves.unfinished_uranium_cell": "Unfinished Uranium Cell",
 
   "item.scguns_alexscaves.uranium_cell": "Uranium Cell",
   "item.scguns_alexscaves.acid_tank": "Acid Tank",
   "item.scguns_alexscaves.brass_bullet": "Brass Bullet",
   "item.scguns_alexscaves.acidic_solution": "Acidic Solution",
+  "item.scguns_alexscaves.tectonic_round": "Tectonic Round",
+
   "item.scguns_alexscaves.atomic_blueprint": "Atomic Blueprint",
   "item.scguns_alexscaves.abyssal_blueprint": "Abyssal Blueprint",
   "item.scguns_alexscaves.forlorn_blueprint": "Forlorn Blueprint",
@@ -38,6 +50,7 @@
   "item.scguns_alexscaves.polymer_gun_frame": "Polymer Gun Frame",
 
   "item.scguns_alexscaves.rad_agent_spawn_egg": "Rad Agent Spawn Egg",
+  "entity.scguns_alexscaves.rad-agent": "Rad Agent",
 
   "block.scguns_alexscaves.polymer_plate_block": "Polymer Plate Block",
   "block.scguns_alexscaves.chiseled_polymer_plate_block": "Chiseled Polymer Plate Block",

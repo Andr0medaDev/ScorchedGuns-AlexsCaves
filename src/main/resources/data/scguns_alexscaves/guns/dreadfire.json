@@ -1,0 +1,74 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.0,
+      "yOffset": 4.7,
+      "zOffset": -12.5,
+      "textureLocation": "muzzle_flash_forlorn",
+      "spawnParticles": "true",
+      "particleType": "scguns_alexscaves:magic_small",
+      "particleCount": 7,
+      "particleSpread": 0.5,
+      "particleRingRadius": 0.5
+    }
+  },
+  "general": {
+    "weaponType": "rifle",
+    "fireMode": "scguns:automatic",
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:two_handed",
+    "rate": 7,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 14,
+    "criticalChance": 0.05
+  },
+  "modules": {
+    "attachments": {
+      "barrel": {
+        "scale": 0.0
+      },
+      "stock": {
+        "scale": 0.0
+      },
+      "magazine": {
+        "scale": 0.0
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 6.375,
+      "zOffset": -1.25
+    }
+  },
+  "projectile": {
+    "alwaysSpread": false,
+    "recoilAngle": 1.75,
+    "recoilKick": 1.125,
+    "spread": 2.0,
+    "advantage": "scguns:none",
+    "damage": 9.0,
+    "ejectsCasing": false,
+    "gravity": false,
+    "item": "alexscaves:pure_darkness",
+    "life": 45,
+    "size": 0.05,
+    "speed": 9.5,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 23,
+    "reloadItem": "alexscaves:pure_darkness",
+    "reloadTimer": 125,
+    "reloadType": "scguns:single_item"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns_alexscaves:item.forlorn_dual.fire2",
+    "fire": "scguns_alexscaves:item.forlorn_dual.fire2",
+    "reload": "scguns:item.gauss.reload",
+    "silencedFire": "scguns:item.bruiser.silenced_fire",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}
