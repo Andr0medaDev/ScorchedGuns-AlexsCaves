@@ -38,6 +38,7 @@ public class ModCreativeTabs {
                         addItemWithFullAmmo(pOutput, ModItems.EBONY_IVORY.get());
                         addItemWithFullAmmo(pOutput, ModItems.FORLORN_PISTOL.get());
                         addItemWithFullAmmo(pOutput, ModItems.DRAGONFLY.get());
+                        addItemWithFullAmmo(pOutput, ModItems.QLIPOTH.get());
                         addItemWithFullAmmo(pOutput, ModItems.DREADFIRE.get());
                         addItemWithFullAmmo(pOutput, ModItems.ECLIPSE.get());
                         addItemWithFullAmmo(pOutput, ModItems.REDSTONE_REPEATER.get());

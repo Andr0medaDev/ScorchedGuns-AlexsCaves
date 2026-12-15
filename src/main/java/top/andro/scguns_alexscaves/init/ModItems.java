@@ -10,10 +10,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import top.ribs.scguns.common.item.acgun.AbyssalGunItem;
-import top.ribs.scguns.common.item.acgun.AcidGunItem;
-import top.ribs.scguns.common.item.acgun.ForlornGunItem;
-import top.ribs.scguns.common.item.acgun.RadioactiveGunItem;
+import top.ribs.scguns.common.item.acgun.*;
 import top.ribs.scguns.init.ModEffects;
 import top.ribs.scguns.init.ModSounds;
 import top.ribs.scguns.item.AmmoItem;
@@ -51,7 +48,7 @@ public class ModItems {
                     0.001F)
     );
     public static final RegistryObject<AnimatedGunItem> FISSION_FEVER = ITEMS.register("fission_fever",
-            () -> new RadioactiveGunItem(
+            () -> new TransparentRadioactiveGunItem(
                     new Item.Properties().stacksTo(1).durability(850).rarity(RARITY_RADIOACTIVE),
                     "fission_fever", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
@@ -210,6 +207,17 @@ public class ModItems {
             () -> new ForlornGunItem(
                     new Item.Properties().stacksTo(1).durability(1600).rarity(RARITY_FORLORN),
                     "dragonfly", // Model path
+                    ModSounds.MAG_OUT.get(),        // Reload sound mag out
+                    ModSounds.MAG_IN.get(),         // Reload sound mag in
+                    ModSounds.RELOAD_END.get(),           // Reload sound end
+                    ModSounds.COPPER_GUN_JAM.get(),      // Ejector sound pull
+                    ModSounds.COPPER_GUN_JAM.get()    // Ejector sound release
+            )
+    );
+    public static final RegistryObject<AnimatedGunItem> QLIPOTH = ITEMS.register("qlipoth",
+            () -> new ForlornGunItem(
+                    new Item.Properties().stacksTo(1).durability(1600).rarity(RARITY_FORLORN),
+                    "qlipoth", // Model path
                     ModSounds.MAG_OUT.get(),        // Reload sound mag out
                     ModSounds.MAG_IN.get(),         // Reload sound mag in
                     ModSounds.RELOAD_END.get(),           // Reload sound end
