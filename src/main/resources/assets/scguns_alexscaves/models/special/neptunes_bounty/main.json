@@ -1,0 +1,464 @@
+{
+	"credit": "Made with Blockbench",
+	"loader": "framework:open_model",
+	"texture_size": [32, 32],
+	"textures": {
+		"particle": "scguns_alexscaves:item/neptunes_bounty",
+		"neptunes_bounty": "scguns_alexscaves:item/neptunes_bounty"
+	},
+	"components": [
+		{
+			"from": [7.249, 3.19667, 1.42633],
+			"to": [8.751, 4.69867, 13.42833],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 8.5, 7]},
+			"faces": {
+				"north": {"uv": [9.5, 3.5, 10.25, 4.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [0, 3, 6, 3.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [10, 2, 10.75, 2.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [0, 4, 6, 4.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0.75, 11, 0, 5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [1.75, 5, 1, 11], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.499, 1.47922, 16.11004],
+			"to": [8.501, 3.98122, 21.11204],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.05, 2.53022, 14.96104]},
+			"faces": {
+				"north": {"uv": [6.5, 10.75, 6, 9.5], "rotation": 180, "texture": "#neptunes_bounty"},
+				"east": {"uv": [5, 0, 6.25, 2.5], "rotation": 90, "texture": "#neptunes_bounty"},
+				"south": {"uv": [10, 9, 9.5, 10.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [4, 5, 5.25, 7.5], "rotation": 270, "texture": "#neptunes_bounty"},
+				"up": {"uv": [8.5, 4.5, 9, 7], "texture": "#neptunes_bounty"},
+				"down": {"uv": [5, 7.5, 5.5, 10], "rotation": 180, "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.499, 0.849, 11.949],
+			"to": [8.501, 2.351, 15.451],
+			"rotation": {"angle": 32.5, "axis": "x", "origin": [8.05, 1.9, 16.3]},
+			"faces": {
+				"north": {"uv": [2, 11.75, 1.5, 11], "rotation": 180, "texture": "#neptunes_bounty"},
+				"east": {"uv": [7.5, 6, 8.25, 7.75], "rotation": 90, "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 2, 11, 2.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [7.5, 8, 8.25, 9.75], "rotation": 270, "texture": "#neptunes_bounty"},
+				"up": {"uv": [7, 8.5, 7.5, 10.25], "texture": "#neptunes_bounty"},
+				"down": {"uv": [6.5, 8.5, 7, 10.25], "rotation": 180, "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.75, 2.44767, 2.65233],
+			"to": [7.75, 4.44767, 3.65233],
+			"rotation": {"angle": 12.5, "axis": "z", "origin": [7.76, 7.75, -2.025]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"east": {"uv": [5, 10, 5.5, 11], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 0.5, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 0.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [6.999, 3.69667, -2.57367],
+			"to": [9.001, 4.94867, -1.32167],
+			"rotation": {"angle": -45, "axis": "x", "origin": [8.01, 9, 3.25]},
+			"faces": {
+				"north": {"uv": [9, 5, 10, 5.75], "texture": "#neptunes_bounty"},
+				"east": {"uv": [10, 6, 10.75, 6.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [9, 6, 10, 6.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [10, 7, 10.75, 7.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [3, 10.25, 2, 9.5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [4, 9.5, 3, 10.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8, 1.19767, 9.92733],
+			"to": [8, 3.19767, 14.42733],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 6.5, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"east": {"uv": [5.5, 5, 7.75, 6], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 2.25, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 2.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8.25, 2.44767, 2.65233],
+			"to": [8.25, 4.44767, 3.65233],
+			"rotation": {"angle": -12.5, "axis": "z", "origin": [8.26, 7.75, -2.025]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"west": {"uv": [10.5, 3.5, 11, 4.5], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 0.5, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 0.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8, 1.19767, -7.07267],
+			"to": [8, 4.19767, 2.42733],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 6.5, -5]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1.5], "texture": "#neptunes_bounty"},
+				"east": {"uv": [0, 0, 4.75, 1.5], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1.5], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 4.75, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 4.75], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.249, 4.69667, 1.42633],
+			"to": [8.751, 5.19867, 10.42833],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 9, 7]},
+			"faces": {
+				"north": {"uv": [11.5, 6, 12.25, 6.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [8.5, 3, 13, 3.25], "texture": "#neptunes_bounty"},
+				"south": {"uv": [6.5, 11.5, 7.25, 11.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [9, 1, 13.5, 1.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [2.75, 9.5, 2, 5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [3.75, 5, 3, 9.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.249, 4.69667, 12.42633],
+			"to": [8.751, 5.19867, 13.42833],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 9, 10]},
+			"faces": {
+				"north": {"uv": [11.5, 6.5, 12.25, 6.75], "texture": "#neptunes_bounty"},
+				"east": {"uv": [10.5, 11.5, 11, 11.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 7, 12.25, 7.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [11.5, 11, 12, 11.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [8.25, 2.5, 7.5, 2], "texture": "#neptunes_bounty"},
+				"down": {"uv": [11.75, 4, 11, 4.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.43865, 2.92267, 10.42733],
+			"to": [11.43865, 3.92267, 12.42733],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 7.475, 2.75]},
+			"faces": {
+				"north": {"uv": [11.5, 2.5, 12, 3], "texture": "#neptunes_bounty"},
+				"east": {"uv": [5, 2.5, 6, 3], "texture": "#neptunes_bounty"},
+				"west": {"uv": [6, 4.5, 7, 5], "texture": "#neptunes_bounty"},
+				"up": {"uv": [7, 11.5, 6.5, 10.5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [7.5, 10.5, 7, 11.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.5, 0.98022, 20.11104],
+			"to": [8.5, 1.48022, 21.11104],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.05, 2.53022, 14.96104]},
+			"faces": {
+				"north": {"uv": [12.5, 0.25, 12, 0], "rotation": 180, "texture": "#neptunes_bounty"},
+				"east": {"uv": [11.5, 11.5, 11.75, 12], "rotation": 90, "texture": "#neptunes_bounty"},
+				"south": {"uv": [1, 12, 0.5, 12.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [0, 12, 0.25, 12.5], "rotation": 270, "texture": "#neptunes_bounty"},
+				"up": {"uv": [3.5, 11.5, 4, 12], "texture": "#neptunes_bounty"},
+				"down": {"uv": [3, 11.5, 3.5, 12], "rotation": 180, "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.5, 2.07619, 17.56707],
+			"to": [8.5, 2.57619, 20.56707],
+			"rotation": {"angle": 15, "axis": "x", "origin": [8.05, 3.62619, 14.41707]},
+			"faces": {
+				"north": {"uv": [12.5, 0.75, 12, 0.5], "rotation": 180, "texture": "#neptunes_bounty"},
+				"east": {"uv": [6, 11, 6.25, 12.5], "rotation": 90, "texture": "#neptunes_bounty"},
+				"south": {"uv": [1.5, 12, 1, 12.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [11, 6.5, 11.25, 8], "rotation": 270, "texture": "#neptunes_bounty"},
+				"up": {"uv": [5.5, 9.5, 6, 11], "texture": "#neptunes_bounty"},
+				"down": {"uv": [8, 4.5, 8.5, 6], "rotation": 180, "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.4991, 1.47932, 15.11014],
+			"to": [8.5009, 2.98112, 16.11194],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.05, 2.53022, 14.96104]},
+			"faces": {
+				"north": {"uv": [11.5, 9.25, 11, 8.5], "rotation": 180, "texture": "#neptunes_bounty"},
+				"east": {"uv": [7.5, 11, 8.25, 11.5], "rotation": 90, "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 9.5, 11, 10.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [11, 8, 11.75, 8.5], "rotation": 270, "texture": "#neptunes_bounty"},
+				"up": {"uv": [4.5, 11.5, 5, 12], "texture": "#neptunes_bounty"},
+				"down": {"uv": [4, 11.5, 4.5, 12], "rotation": 180, "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.5, 2.39458, 14.8422],
+			"to": [8.5, 3.39458, 16.3422],
+			"rotation": {"angle": -45, "axis": "x", "origin": [8.05, 3.54458, 15.8922]},
+			"faces": {
+				"north": {"uv": [5, 11.5, 5.5, 12], "texture": "#neptunes_bounty"},
+				"east": {"uv": [10, 11, 10.75, 11.5], "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 5, 12, 5.5], "texture": "#neptunes_bounty"},
+				"west": {"uv": [11, 10.5, 11.75, 11], "texture": "#neptunes_bounty"},
+				"up": {"uv": [11.5, 11.75, 11, 11], "texture": "#neptunes_bounty"},
+				"down": {"uv": [12, 0, 11.5, 0.75], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8, 4.12267, -5.57267],
+			"to": [8, 6.12267, -3.07267],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 9.425, -4.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"east": {"uv": [8.5, 8, 9.75, 9], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 1.25, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 1.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8, 2.19767, 3.42733],
+			"to": [8, 4.19767, 4.42733],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 6.5, -3]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"east": {"uv": [9.5, 10.5, 10, 11.5], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 0.5, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 0.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.874, 5.19667, 9.42633],
+			"to": [8.126, 5.44867, 9.92833],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.135, 9.5, 6.5]},
+			"faces": {
+				"north": {"uv": [12, 5, 12.25, 5.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [12, 5.5, 12.25, 5.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [6.5, 12, 6.75, 12.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [7, 12, 7.25, 12.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [7.75, 12.25, 7.5, 12], "texture": "#neptunes_bounty"},
+				"down": {"uv": [8.25, 12, 8, 12.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.6115, 4.19667, 9.17633],
+			"to": [11.1135, 4.69867, 10.17833],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 8.5, 6.5]},
+			"faces": {
+				"east": {"uv": [1.5, 12, 2, 12.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [12, 1.5, 12.5, 1.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [2.25, 12.5, 2, 12], "texture": "#neptunes_bounty"},
+				"down": {"uv": [12.25, 2, 12, 2.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [7.249, 1.27393, 2.14856],
+			"to": [8.751, 2.77593, 3.65056],
+			"rotation": {"angle": -45, "axis": "x", "origin": [8.01, 2, 2.9]},
+			"faces": {
+				"north": {"uv": [7.5, 10, 8.25, 10.75], "texture": "#neptunes_bounty"},
+				"east": {"uv": [10, 8, 10.75, 8.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [10, 9, 10.75, 9.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [10, 10, 10.75, 10.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [11.25, 0.75, 10.5, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [2.75, 10.5, 2, 11.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [4.38064, 0.69667, 4.92633],
+			"to": [5.88264, 2.19867, 9.42833],
+			"rotation": {"angle": 45, "axis": "z", "origin": [5.14164, 5.5, 7]},
+			"faces": {
+				"north": {"uv": [4, 10, 4.75, 10.75], "texture": "#neptunes_bounty"},
+				"east": {"uv": [6.5, 0, 8.75, 0.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [10, 5, 10.75, 5.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [6.5, 1, 8.75, 1.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [7.25, 8.25, 6.5, 6], "texture": "#neptunes_bounty"},
+				"down": {"uv": [4.75, 7.5, 4, 9.75], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [4.63064, 0.94667, 4.42633],
+			"to": [5.63264, 1.94867, 4.92833],
+			"rotation": {"angle": 45, "axis": "z", "origin": [5.14164, 5.5, 9]},
+			"faces": {
+				"north": {"uv": [2, 11.5, 2.5, 12], "texture": "#neptunes_bounty"},
+				"east": {"uv": [9.5, 11.5, 9.75, 12], "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 2, 12, 2.5], "texture": "#neptunes_bounty"},
+				"west": {"uv": [11.5, 9.5, 11.75, 10], "texture": "#neptunes_bounty"},
+				"up": {"uv": [10.5, 11.75, 10, 11.5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [12, 10, 11.5, 10.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8.499, 4.69667, 12.05133],
+			"to": [9.751, 5.07367, 12.42833],
+			"rotation": {"angle": -7.5, "axis": "z", "origin": [8.26, 9, 9]},
+			"faces": {
+				"north": {"uv": [7.5, 11.5, 8.25, 11.75], "texture": "#neptunes_bounty"},
+				"east": {"uv": [12, 2.5, 12.25, 2.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.5, 7.5, 12.25, 7.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [3, 12, 3.25, 12.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [12.25, 8.75, 11.5, 8.5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [12.25, 9, 11.5, 9.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [9.749, 4.62167, 12.00133],
+			"to": [10.251, 5.12367, 12.50333],
+			"rotation": {"angle": -7.5, "axis": "z", "origin": [8.26, 8.975, 9]},
+			"faces": {
+				"north": {"uv": [3.5, 12, 3.75, 12.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [4, 12, 4.25, 12.25], "texture": "#neptunes_bounty"},
+				"south": {"uv": [12, 4, 12.25, 4.25], "texture": "#neptunes_bounty"},
+				"west": {"uv": [4.5, 12, 4.75, 12.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [12.25, 4.75, 12, 4.5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [5.25, 12, 5, 12.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.43765, 2.92167, 10.42633],
+			"to": [11.43965, 3.92367, 12.42833],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 7.475, 2.75]},
+			"faces": {
+				"north": {"uv": [11.5, 5.5, 12, 6], "texture": "#neptunes_bounty"},
+				"east": {"uv": [6.5, 2, 7.5, 2.5], "texture": "#neptunes_bounty"},
+				"west": {"uv": [7, 4.5, 8, 5], "texture": "#neptunes_bounty"},
+				"up": {"uv": [1, 12, 0.5, 11], "texture": "#neptunes_bounty"},
+				"down": {"uv": [1.5, 11, 1, 12], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [8, 3.19767, -10.57267],
+			"to": [8, 5.69767, -7.07267],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 8.5, -14.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"east": {"uv": [14.25, 0, 16, 1.25], "texture": "#neptunes_bounty"},
+				"south": {"uv": [0, 0, 0, 1], "texture": "#neptunes_bounty"},
+				"up": {"uv": [0, 1.25, 0, 0], "texture": "#neptunes_bounty"},
+				"down": {"uv": [0, 0, 0, 1.25], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.68865, 3.17267, -7.57267],
+			"to": [11.18865, 3.67267, -1.57267],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 7.475, -15.25]},
+			"faces": {
+				"north": {"uv": [2.5, 12, 2.75, 12.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [9, 1.5, 12, 1.75], "texture": "#neptunes_bounty"},
+				"south": {"uv": [11.75, 1.5, 12, 1.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [9, 4.5, 12, 4.75], "texture": "#neptunes_bounty"},
+				"up": {"uv": [8.75, 12, 8.5, 9], "texture": "#neptunes_bounty"},
+				"down": {"uv": [9.25, 9, 9, 12], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.43865, 2.92267, -5.57267],
+			"to": [11.43865, 3.92267, 1.42733],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 7.475, -8.25]},
+			"faces": {
+				"north": {"uv": [2.5, 11.5, 3, 12], "texture": "#neptunes_bounty"},
+				"east": {"uv": [6, 3.5, 9.5, 4], "texture": "#neptunes_bounty"},
+				"west": {"uv": [6, 4, 9.5, 4.5], "texture": "#neptunes_bounty"},
+				"up": {"uv": [6, 9.5, 5.5, 6], "texture": "#neptunes_bounty"},
+				"down": {"uv": [6.5, 6, 6, 9.5], "texture": "#neptunes_bounty"}
+			}
+		},
+		{
+			"from": [10.68865, 2.42267, -1.57267],
+			"to": [11.18865, 2.92267, 1.42733],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 6.725, -8.25]},
+			"faces": {
+				"north": {"uv": [12, 8, 12.25, 8.25], "texture": "#neptunes_bounty"},
+				"east": {"uv": [11, 3.5, 12.5, 3.75], "texture": "#neptunes_bounty"},
+				"west": {"uv": [4, 11, 5.5, 11.25], "texture": "#neptunes_bounty"},
+				"up": {"uv": [11.25, 6.5, 11, 5], "texture": "#neptunes_bounty"},
+				"down": {"uv": [5.75, 11, 5.5, 12.5], "texture": "#neptunes_bounty"}
+			}
+		}
+	],
+	"display": {
+		"firstperson_righthand": {
+			"translation": [-4.5, 9.25, 0]
+		}
+	},
+	"groups": [
+		{
+			"uuid": "637a29e2-dd4e-7868-9c4d-5151bf056cf6",
+			"isOpen": true,
+			"children": [
+				{
+					"uuid": "d2456a8b-7442-b8c0-c7b9-c279e3bc1a16",
+					"isOpen": true,
+					"children": [
+						"3344dff1-7713-89dd-5502-442b3e194724",
+						"7c7d3ebe-f184-c29a-7457-cf6584ac0234",
+						"127c8b98-3a78-72b8-fdbf-6af1c490a801",
+						"0a82c576-334f-2197-140d-b8b257cbdb00",
+						"19c042a2-37a4-d77a-d86a-d07bf1191f15",
+						"0c5f1114-603c-e07d-0a4b-ee516b222822",
+						"232959a2-bef0-0d82-e703-91b59d9846b3",
+						"22d9b7d5-5c83-0be7-f29c-06cd2ba765ea",
+						"3fb2feca-ae3c-b2b7-6d3f-565fe82b8074",
+						"9242e76e-29bc-71bf-3006-33de7e4c6513",
+						"78c05bcb-49d5-4b46-9056-56cd8d3947d2",
+						"79f21ed0-7da7-d5ed-c0ff-ae5661af491f",
+						"57d642b2-890a-5e22-df1c-85da75bc2576",
+						"8d042d3d-9c5a-afb2-182e-3ad7aa72dc2c",
+						"c4343967-0dc6-7d58-6673-3650c432e7f8",
+						"e1b483b3-5f6b-846c-df41-be5b8a3e3b8f",
+						"1ea94c92-a9d8-2558-405f-5f1e7b5645ad",
+						"33e9b662-5c0b-2d72-0f16-7898a3586d94",
+						"2125a8a1-ae78-bc81-9481-9ba430cdd129",
+						{
+							"uuid": "5a5c986f-d673-4b7d-8878-91e8529dabf9",
+							"isOpen": false,
+							"children": ["94f2ced9-d9f7-ca1c-21a9-0937aed160c1"]
+						},
+						{
+							"uuid": "0a04f33a-7380-afae-026b-fd153807dd9d",
+							"isOpen": true,
+							"children": ["b866eaab-ca3c-54da-4714-49e9f99b817f", "5fbbcd2e-9be2-af63-961d-c1de4620fbd3"]
+						},
+						{
+							"uuid": "4b1756c6-cc02-e674-ed7e-1cf42e026e66",
+							"isOpen": true,
+							"children": [
+								{
+									"uuid": "81784b0a-19c5-5da7-ac2d-a5a78e6f5761",
+									"isOpen": true,
+									"children": ["5f6f34fe-5e0e-550c-820a-721da48e2240", "52a85bf7-8ad5-d161-a83a-d09586db3345"]
+								},
+								"1863c047-c557-c042-9f98-ff5c7f8008a9"
+							]
+						},
+						{
+							"uuid": "5651d3e8-5f55-719d-166b-0f6b75f85aa1",
+							"isOpen": true,
+							"children": [
+								{
+									"uuid": "74a0fb75-504b-a64a-e124-043b82430c8f",
+									"isOpen": true,
+									"children": ["9ceac46e-07c1-de82-683a-5e73dbe95d26", "3b31a7fb-e7ea-f51d-9895-ed6ea176b172"]
+								},
+								"328235ad-6853-a34d-b41d-38dcd550beee",
+								"2dd207d5-fd60-780c-696c-7c914cca5575"
+							]
+						}
+					]
+				},
+				{
+					"uuid": "c75113d4-e771-48ec-23cd-8a4fe52552fb",
+					"isOpen": true,
+					"children": []
+				},
+				{
+					"uuid": "bcb577cf-8023-35ec-eb12-cef9b903c601",
+					"isOpen": true,
+					"children": []
+				},
+				{
+					"uuid": "d30c9305-4501-562b-8240-0adb0bb3b9ca",
+					"isOpen": false,
+					"children": []
+				}
+			]
+		},
+		"4ff54695-92d7-8afa-b642-fa85f2f9f487"
+	]
+}

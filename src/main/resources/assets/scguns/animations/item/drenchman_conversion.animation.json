@@ -1,0 +1,26 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": true,
+			"bones": {
+				"right_arm": {
+					"rotation": {
+						"vector": [90, 10, -180]
+					},
+					"position": {
+						"vector": [6.65, -3.95, -0.25]
+					}
+				},
+				"left_arm": {
+					"rotation": {
+						"vector": [65.21574, -18.23926, -106.93137]
+					},
+					"position": {
+						"vector": [-4.5, -3.7, -4.85]
+					}
+				}
+			}
+		}
+	}
+}

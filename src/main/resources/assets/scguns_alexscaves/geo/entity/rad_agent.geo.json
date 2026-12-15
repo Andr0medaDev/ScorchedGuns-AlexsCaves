@@ -1,0 +1,114 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "Rad Agent",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "Waist",
+					"parent": "Rad Agent",
+					"pivot": [0, 20, 0]
+				},
+				{
+					"name": "Head",
+					"parent": "Waist",
+					"pivot": [0, 23, 0],
+					"cubes": [
+						{"origin": [-4, 17, -4.25], "size": [8, 12, 0], "uv": [70, 0]},
+						{"origin": [-4, 16, -4], "size": [8, 14, 7], "uv": [40, 0]},
+						{"origin": [-10, 16, 0], "size": [20, 26, 0], "pivot": [0, 23, 0], "rotation": [0, 45, 0], "uv": [0, 0]},
+						{"origin": [-10, 16, 0], "size": [20, 26, 0], "pivot": [0, 23, 0], "rotation": [0, -45, 0], "uv": [0, 0], "mirror": true},
+						{"origin": [-10, 23, -0.5], "size": [20, 17, 0], "uv": [0, 71]}
+					]
+				},
+				{
+					"name": "Body",
+					"parent": "Waist",
+					"pivot": [0, 20, 0],
+					"cubes": [
+						{"origin": [-4, 12, -3], "size": [8, 4, 6], "uv": [40, 21]},
+						{"origin": [-5, 21, 1], "size": [10, 4, 4], "pivot": [0, 23, 3], "rotation": [-45, 0, 0], "uv": [40, 48]},
+						{"origin": [-0.5, 11.5, -2.5], "size": [5, 12, 5], "inflate": -0.0025, "pivot": [4.5, 11.5, 0.5], "rotation": [0, 0, 15], "uv": [40, 31]},
+						{"origin": [-4.5, 11.5, -2.5], "size": [5, 12, 5], "inflate": -0.0025, "pivot": [-4.5, 11.5, 0.5], "rotation": [0, 0, -15], "uv": [40, 31], "mirror": true}
+					]
+				},
+				{
+					"name": "arms",
+					"parent": "Waist",
+					"pivot": [0, 20, 0]
+				},
+				{
+					"name": "Right Arm",
+					"parent": "arms",
+					"pivot": [-8, 20.33333, 0],
+					"cubes": [
+						{"origin": [-10, 13, -2], "size": [4, 6, 4], "inflate": 0.1, "uv": [40, 56], "mirror": true},
+						{"origin": [-11, 17, -3], "size": [6, 6, 6], "uv": [0, 52], "mirror": true}
+					]
+				},
+				{
+					"name": "item_bone",
+					"parent": "Right Arm",
+					"pivot": [-8, 22, -2]
+				},
+				{
+					"name": "Right Hand",
+					"parent": "Right Arm",
+					"pivot": [-8, 13, 0],
+					"cubes": [
+						{"origin": [-10, 7, -2], "size": [4, 6, 4], "uv": [56, 56], "mirror": true}
+					]
+				},
+				{
+					"name": "Left Arm",
+					"parent": "arms",
+					"pivot": [8, 20.33333, 0],
+					"cubes": [
+						{"origin": [5, 17, -3], "size": [6, 6, 6], "uv": [0, 52]},
+						{"origin": [6, 13, -2], "size": [4, 6, 4], "inflate": 0.1, "uv": [40, 56]}
+					]
+				},
+				{
+					"name": "offhand_item_bone",
+					"parent": "Left Arm",
+					"pivot": [6, 22, 0]
+				},
+				{
+					"name": "Left Hand",
+					"parent": "Left Arm",
+					"pivot": [8, 13, 0],
+					"cubes": [
+						{"origin": [6, 7, -2], "size": [4, 6, 4], "uv": [56, 56]}
+					]
+				},
+				{
+					"name": "Left Leg",
+					"parent": "Rad Agent",
+					"pivot": [2, 12, 0],
+					"cubes": [
+						{"origin": [0, 0, -2], "size": [4, 12, 4], "uv": [24, 52]}
+					]
+				},
+				{
+					"name": "Right Leg",
+					"parent": "Rad Agent",
+					"pivot": [-2, 12, 0],
+					"cubes": [
+						{"origin": [-4, 0, -2], "size": [4, 12, 4], "uv": [24, 52], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,428 @@
+{
+	"credit": "Made with Blockbench",
+	"loader": "framework:open_model",
+	"texture_size": [32, 32],
+	"textures": {
+		"particle": "scguns_alexscaves:item/fission_fever",
+		"fission_fever": "scguns_alexscaves:item/fission_fever"
+	},
+	"components": [
+		{
+			"from": [7.5, 0.25, 14.25],
+			"to": [8.5, 3.75, 15.75],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8.05, 0.4, 15.3]},
+			"faces": {
+				"north": {"uv": [2, 6.5, 2.5, 8.25], "texture": "#fission_fever"},
+				"east": {"uv": [3.5, 0, 4.25, 1.75], "texture": "#fission_fever"},
+				"south": {"uv": [2.5, 6.5, 3, 8.25], "texture": "#fission_fever"},
+				"west": {"uv": [0, 5.5, 0.75, 7.25], "texture": "#fission_fever"},
+				"up": {"uv": [6.5, 8, 7, 8.75], "texture": "#fission_fever"},
+				"down": {"uv": [7, 8, 7.5, 8.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8, 1.5, 11],
+			"to": [8, 3, 13.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7.95233, 7.99767]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 0.75], "texture": "#fission_fever"},
+				"south": {"uv": [0, 0, 0, 0.75], "texture": "#fission_fever"},
+				"west": {"uv": [5.5, 6, 6.75, 6.75], "texture": "#fission_fever"},
+				"up": {"uv": [0, 0, 0, 1.25], "texture": "#fission_fever"},
+				"down": {"uv": [0, 0, 0, 1.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.4992, 2.9992, 8.9992],
+			"to": [8.5008, 3.5008, 14.5008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 8.05233, 7.82267]},
+			"faces": {
+				"north": {"uv": [9, 2.5, 9.5, 2.75], "texture": "#fission_fever"},
+				"east": {"uv": [6.5, 2, 9.25, 2.25], "texture": "#fission_fever"},
+				"south": {"uv": [9, 3, 9.5, 3.25], "texture": "#fission_fever"},
+				"west": {"uv": [6.5, 5.5, 9.25, 5.75], "texture": "#fission_fever"},
+				"down": {"uv": [4.5, 3.5, 5, 6.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.3742, 3.4992, 8.9992],
+			"to": [8.6258, 5.5008, 15.5008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.885, 8.55233, 7.82267]},
+			"faces": {
+				"north": {"uv": [1, 7, 1.75, 8], "texture": "#fission_fever"},
+				"east": {"uv": [0, 0, 3.25, 1], "texture": "#fission_fever"},
+				"south": {"uv": [4.5, 7, 5.25, 8], "texture": "#fission_fever"},
+				"west": {"uv": [0, 1, 3.25, 2], "texture": "#fission_fever"},
+				"up": {"uv": [0, 2, 0.75, 5.25], "texture": "#fission_fever"},
+				"down": {"uv": [1, 2, 1.75, 5.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.4992, 5.4992, 8.9992],
+			"to": [8.5008, 5.7508, 15.5008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 10.55233, 7.82267]},
+			"faces": {
+				"east": {"uv": [6.5, 1, 9.75, 1.25], "texture": "#fission_fever"},
+				"south": {"uv": [9, 4.5, 9.5, 4.75], "texture": "#fission_fever"},
+				"west": {"uv": [6.5, 1.5, 9.75, 1.75], "texture": "#fission_fever"},
+				"up": {"uv": [4, 4, 4.5, 7.25], "texture": "#fission_fever"},
+				"down": {"uv": [4.5, 0, 5, 3.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.6242, 5.7492, 14.4992],
+			"to": [7.8758, 6.0008, 15.0008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.135, 10.80233, 7.82267]},
+			"faces": {
+				"north": {"uv": [9, 8.5, 9.25, 8.75], "texture": "#fission_fever"},
+				"east": {"uv": [9, 9, 9.25, 9.25], "texture": "#fission_fever"},
+				"south": {"uv": [0, 9.5, 0.25, 9.75], "texture": "#fission_fever"},
+				"west": {"uv": [9.5, 0, 9.75, 0.25], "texture": "#fission_fever"},
+				"up": {"uv": [0.5, 9.5, 0.75, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 0.5, 9.75, 0.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.1242, 5.7492, 14.4992],
+			"to": [8.3758, 6.0008, 15.0008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.635, 10.80233, 7.82267]},
+			"faces": {
+				"north": {"uv": [6.5, 9, 6.75, 9.25], "texture": "#fission_fever"},
+				"east": {"uv": [9, 6.5, 9.25, 6.75], "texture": "#fission_fever"},
+				"south": {"uv": [7, 9, 7.25, 9.25], "texture": "#fission_fever"},
+				"west": {"uv": [9, 7, 9.25, 7.25], "texture": "#fission_fever"},
+				"up": {"uv": [7.5, 9, 7.75, 9.25], "texture": "#fission_fever"},
+				"down": {"uv": [8, 9, 8.25, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.6242, 5.7492, 3.4992],
+			"to": [7.8758, 6.0008, 4.0008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.135, 10.80233, -3.17733]},
+			"faces": {
+				"north": {"uv": [1, 9.5, 1.25, 9.75], "texture": "#fission_fever"},
+				"east": {"uv": [1.5, 9.5, 1.75, 9.75], "texture": "#fission_fever"},
+				"south": {"uv": [2, 9.5, 2.25, 9.75], "texture": "#fission_fever"},
+				"west": {"uv": [9.5, 2, 9.75, 2.25], "texture": "#fission_fever"},
+				"up": {"uv": [2.5, 9.5, 2.75, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 2.5, 9.75, 2.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.1242, 5.7492, 3.4992],
+			"to": [8.3758, 6.0008, 4.0008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.635, 10.80233, -3.17733]},
+			"faces": {
+				"north": {"uv": [3, 9.5, 3.25, 9.75], "texture": "#fission_fever"},
+				"east": {"uv": [9.5, 3, 9.75, 3.25], "texture": "#fission_fever"},
+				"south": {"uv": [3.5, 9.5, 3.75, 9.75], "texture": "#fission_fever"},
+				"west": {"uv": [9.5, 3.5, 9.75, 3.75], "texture": "#fission_fever"},
+				"up": {"uv": [4, 9.5, 4.25, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 4, 9.75, 4.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.4992, 4.7492, 3.4992],
+			"to": [8.5008, 5.7508, 9.0008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.01, 10.55233, 1.57267]},
+			"faces": {
+				"north": {"uv": [4, 8.5, 4.5, 9], "texture": "#fission_fever"},
+				"east": {"uv": [5, 0, 7.75, 0.5], "texture": "#fission_fever"},
+				"west": {"uv": [5, 0.5, 7.75, 1], "texture": "#fission_fever"},
+				"up": {"uv": [5, 1, 5.5, 3.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.1125, 2.725, 8.5],
+			"to": [11.6125, 4.225, 9],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 7.52733, 0.82267]},
+			"faces": {
+				"north": {"uv": [6.5, 7, 7.25, 7.75], "texture": "#fission_fever"},
+				"east": {"uv": [5, 8.5, 5.25, 9.25], "texture": "#fission_fever"},
+				"south": {"uv": [0, 7.5, 0.75, 8.25], "texture": "#fission_fever"},
+				"west": {"uv": [5.5, 8.5, 5.75, 9.25], "texture": "#fission_fever"},
+				"up": {"uv": [8.5, 5, 9.25, 5.25], "texture": "#fission_fever"},
+				"down": {"uv": [8.5, 6, 9.25, 6.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.1125, 2.725, 3.5],
+			"to": [11.6125, 4.225, 4],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 7.52733, -4.17733]},
+			"faces": {
+				"north": {"uv": [7.5, 7, 8.25, 7.75], "texture": "#fission_fever"},
+				"east": {"uv": [6, 8.5, 6.25, 9.25], "texture": "#fission_fever"},
+				"south": {"uv": [8, 0, 8.75, 0.75], "texture": "#fission_fever"},
+				"west": {"uv": [8.5, 6.5, 8.75, 7.25], "texture": "#fission_fever"},
+				"up": {"uv": [8.5, 7.5, 9.25, 7.75], "texture": "#fission_fever"},
+				"down": {"uv": [8.5, 8, 9.25, 8.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.3617, 2.9742, 1.4992],
+			"to": [11.3633, 3.9758, 3.5008],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 7.52733, -4.67733]},
+			"faces": {
+				"north": {"uv": [4.5, 8.5, 5, 9], "texture": "#fission_fever"},
+				"east": {"uv": [4.5, 8, 5.5, 8.5], "texture": "#fission_fever"},
+				"south": {"uv": [8.5, 4.5, 9, 5], "texture": "#fission_fever"},
+				"west": {"uv": [5.5, 8, 6.5, 8.5], "texture": "#fission_fever"},
+				"up": {"uv": [3.5, 8, 4, 9], "texture": "#fission_fever"},
+				"down": {"uv": [8, 6, 8.5, 7], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.1125, 2.725, 4],
+			"to": [11.6125, 4.225, 8.5],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 7.52733, 0.32267]},
+			"faces": {
+				"east": {"uv": [2, 2, 4.25, 2.75], "texture": "#fission_fever"},
+				"west": {"uv": [2, 3, 4.25, 3.75], "texture": "#fission_fever"},
+				"up": {"uv": [2, 4, 2.75, 6.25], "texture": "#fission_fever"},
+				"down": {"uv": [3, 4, 3.75, 6.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.18865, 2.92267, 1],
+			"to": [11.68865, 4.42267, 1.5],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.68865, 7.725, -4.17733]},
+			"faces": {
+				"north": {"uv": [1, 8, 1.75, 8.75], "texture": "#fission_fever"},
+				"east": {"uv": [8.5, 8.5, 8.75, 9.25], "texture": "#fission_fever"},
+				"south": {"uv": [8, 2.5, 8.75, 3.25], "texture": "#fission_fever"},
+				"west": {"uv": [9, 0, 9.25, 0.75], "texture": "#fission_fever"},
+				"up": {"uv": [1, 9, 1.75, 9.25], "texture": "#fission_fever"},
+				"down": {"uv": [2.5, 9, 3.25, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [10.3617, 2.9742, 3.9992],
+			"to": [11.3633, 3.9758, 8.5008],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10.8725, 7.52733, 0.82267]},
+			"faces": {
+				"east": {"uv": [5.5, 2.5, 7.75, 3], "texture": "#fission_fever"},
+				"west": {"uv": [5.5, 3, 7.75, 3.5], "texture": "#fission_fever"},
+				"up": {"uv": [5.5, 3.5, 6, 5.75], "texture": "#fission_fever"},
+				"down": {"uv": [6, 3.5, 6.5, 5.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.9367, 5.7492, 3.4992],
+			"to": [8.0633, 6.0008, 3.5008],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.3975, 10.80233, -3.17733]},
+			"faces": {
+				"east": {"uv": [0, 0, 0, 0.25], "texture": "#fission_fever"},
+				"south": {"uv": [9.5, 4.5, 9.75, 4.75], "texture": "#fission_fever"},
+				"west": {"uv": [0, 0, 0, 0.25], "texture": "#fission_fever"},
+				"up": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"down": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.625, 1.75, 9.875],
+			"to": [8.375, 4.75, 11.375],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.01, 7.30233, 4.69767]},
+			"faces": {
+				"north": {"uv": [3, 6.5, 3.5, 8], "texture": "#fission_fever"},
+				"east": {"uv": [1, 5.5, 1.75, 7], "texture": "#fission_fever"},
+				"south": {"uv": [3.5, 6.5, 4, 8], "texture": "#fission_fever"},
+				"west": {"uv": [5.5, 1, 6.25, 2.5], "texture": "#fission_fever"},
+				"up": {"uv": [10, 8.75, 9.5, 8], "texture": "#fission_fever"},
+				"down": {"uv": [7.5, 8, 8, 8.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.6245, 1.01266, 10.61675],
+			"to": [8.3755, 2.51366, 12.11775],
+			"rotation": {"angle": 12.5, "axis": "x", "origin": [8.01, 7.56549, 5.43992]},
+			"faces": {
+				"north": {"uv": [8, 8, 8.5, 8.75], "texture": "#fission_fever"},
+				"east": {"uv": [5.5, 7, 6.25, 7.75], "texture": "#fission_fever"},
+				"south": {"uv": [0, 8.5, 0.5, 9.25], "texture": "#fission_fever"},
+				"west": {"uv": [7, 6, 7.75, 6.75], "texture": "#fission_fever"},
+				"down": {"uv": [0.5, 8.5, 1, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.625, -0.2991, 11.17106],
+			"to": [8.375, 1.7009, 12.67106],
+			"rotation": {"angle": 20, "axis": "x", "origin": [8.01, 6.75323, 5.99373]},
+			"faces": {
+				"north": {"uv": [4, 7.5, 4.5, 8.5], "texture": "#fission_fever"},
+				"east": {"uv": [6.5, 3.5, 7.25, 4.5], "texture": "#fission_fever"},
+				"south": {"uv": [3, 8, 3.5, 9], "texture": "#fission_fever"},
+				"west": {"uv": [6.5, 4.5, 7.25, 5.5], "texture": "#fission_fever"},
+				"down": {"uv": [2, 8.5, 2.5, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.374, 1.749, 10.374],
+			"to": [8.376, 4.751, 10.876],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.76, 7.30233, 4.69767]},
+			"faces": {
+				"north": {"uv": [3, 6.5, 3.5, 8], "texture": "#fission_fever"},
+				"east": {"uv": [1.25, 5.5, 1.5, 7], "texture": "#fission_fever"},
+				"south": {"uv": [3.5, 6.5, 4, 8], "texture": "#fission_fever"},
+				"down": {"uv": [7.5, 8, 8, 8.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.3741, 1.01226, 11.11635],
+			"to": [8.3759, 2.51406, 11.61815],
+			"rotation": {"angle": 12.5, "axis": "x", "origin": [8.76, 7.56549, 5.43992]},
+			"faces": {
+				"north": {"uv": [8, 8, 8.5, 8.75], "texture": "#fission_fever"},
+				"east": {"uv": [5.75, 7, 6, 7.75], "texture": "#fission_fever"},
+				"south": {"uv": [0, 8.5, 0.5, 9.25], "texture": "#fission_fever"},
+				"down": {"uv": [0.5, 8.5, 1, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.374, 0.1999, 11.67006],
+			"to": [8.376, 1.7019, 12.17206],
+			"rotation": {"angle": 20, "axis": "x", "origin": [8.76, 6.75323, 5.99373]},
+			"faces": {
+				"north": {"uv": [4, 7.5, 4.5, 8.5], "texture": "#fission_fever"},
+				"east": {"uv": [6.75, 3.5, 7, 4.25], "texture": "#fission_fever"},
+				"south": {"uv": [3, 8, 3.5, 9], "texture": "#fission_fever"},
+				"down": {"uv": [2, 8.5, 2.5, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.624, 0.1999, 11.67006],
+			"to": [7.626, 1.7019, 12.17206],
+			"rotation": {"angle": 20, "axis": "x", "origin": [8.01, 6.75323, 5.99373]},
+			"faces": {
+				"north": {"uv": [4, 7.5, 4.5, 8.5], "texture": "#fission_fever"},
+				"south": {"uv": [3, 8, 3.5, 9], "texture": "#fission_fever"},
+				"west": {"uv": [6.75, 4.5, 7, 5.25], "texture": "#fission_fever"},
+				"down": {"uv": [2, 8.5, 2.5, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.6241, 1.01226, 11.11635],
+			"to": [7.6259, 2.51406, 11.61815],
+			"rotation": {"angle": 12.5, "axis": "x", "origin": [8.01, 7.56549, 5.43992]},
+			"faces": {
+				"north": {"uv": [8, 8, 8.5, 8.75], "texture": "#fission_fever"},
+				"south": {"uv": [0, 8.5, 0.5, 9.25], "texture": "#fission_fever"},
+				"west": {"uv": [7.25, 6, 7.5, 6.75], "texture": "#fission_fever"},
+				"down": {"uv": [0.5, 8.5, 1, 9.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [7.624, 1.749, 10.374],
+			"to": [7.626, 4.751, 10.876],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8.01, 7.30233, 4.69767]},
+			"faces": {
+				"north": {"uv": [3, 6.5, 3.5, 8], "texture": "#fission_fever"},
+				"south": {"uv": [3.5, 6.5, 4, 8], "texture": "#fission_fever"},
+				"west": {"uv": [5.75, 1, 6, 2.5], "texture": "#fission_fever"},
+				"down": {"uv": [7.5, 8, 8, 8.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.89495, 4.5216, 9.999],
+			"to": [9.39695, 5.0236, 10.501],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.65595, 9.57493, 5.82267]},
+			"faces": {
+				"north": {"uv": [5, 9.5, 5.25, 9.75], "texture": "#fission_fever"},
+				"east": {"uv": [9.5, 5, 9.75, 5.25], "texture": "#fission_fever"},
+				"south": {"uv": [5.5, 9.5, 5.75, 9.75], "texture": "#fission_fever"},
+				"west": {"uv": [9.5, 5.5, 9.75, 5.75], "texture": "#fission_fever"},
+				"up": {"uv": [6, 9.5, 6.25, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 6, 9.75, 6.25], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.39295, 6.56843, 14.71727],
+			"to": [8.89495, 6.57043, 15.21927],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.15395, 11.37176, 10.44094]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"east": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"south": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"west": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"up": {"uv": [6.5, 9.5, 6.75, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 6.5, 9.75, 6.75], "texture": "#fission_fever"}
+			}
+		},
+		{
+			"from": [8.39295, 0.16843, 7.91727],
+			"to": [8.89495, 0.17043, 8.41927],
+			"rotation": {"angle": -45, "axis": "x", "origin": [8.15395, 4.97176, 3.64094]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"east": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"south": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"west": {"uv": [0, 0, 0.25, 0], "texture": "#fission_fever"},
+				"up": {"uv": [7, 9.5, 7.25, 9.75], "texture": "#fission_fever"},
+				"down": {"uv": [9.5, 7, 9.75, 7.25], "texture": "#fission_fever"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"uuid": "5f91d771-5e92-c706-0738-0b6fcf0120c8",
+			"isOpen": true,
+			"children": [
+				"a648dc6a-d6d4-f3b7-5ded-63436685e708",
+				"93329119-3abe-b6e8-d3c3-e54fee1c9a88",
+				"9ce61ab1-089f-ef45-9335-38a4870eacdd",
+				"c89381f2-d36f-a765-b821-0d60cd90ccba",
+				"4f9632a6-7133-a281-08a3-5dade8ab28e6",
+				"4f8559e2-bbe5-83be-69f3-6e2d156f48fa",
+				"602d0efc-23bd-dcaf-c9ee-cc0e5fbfc239",
+				"53cbebe9-6a81-51c0-7c90-4c5af9d143e3",
+				"4ecd6b25-2e3f-31b0-f7eb-661712920e2f",
+				"1b051fc0-2af5-59eb-82d0-295672c13904",
+				"3fafa77e-f148-0c79-bf3f-85c8f74740b6",
+				"c7e1c4da-0adb-366e-2a4c-c84a9e284fc2",
+				"5294c357-9171-28aa-3e58-a1ea7b4e4556",
+				"bdb51247-1bd2-af80-35c4-0724874122ad",
+				"b63d521a-39e0-3667-f0d2-41e699f459c4",
+				{
+					"uuid": "f3f533c3-0749-ceb8-4fd9-0c05e91a41b4",
+					"isOpen": false,
+					"children": ["44dee3d9-96e9-ec30-23cd-3aaeddbfaeb7", "caf99018-1d44-54f8-ab1d-454f3eb49df0"]
+				},
+				{
+					"uuid": "e38f48bf-05cf-66fe-2c59-ef61fb57edc9",
+					"isOpen": true,
+					"children": [
+						"72bff6df-2ab7-8230-c414-1d39be4b2c6a",
+						"1a74dd97-4057-7928-4d14-b31cc779a79a",
+						"2e0fcafe-54ae-1444-4280-b0ce029847e5",
+						{
+							"uuid": "20445406-3584-99b1-55b4-d3c141e3b147",
+							"isOpen": true,
+							"children": [
+								"4a431bdf-b2ea-5fad-67b7-80cd659772be",
+								"34ec6f17-8a42-d3b1-fbb8-6a47ad1b2493",
+								"12059f2f-d33b-450e-233d-57bb58ca604a",
+								"fff44f3b-c464-bf79-0f4a-002fd759d42f",
+								"1af22329-fe81-c75f-d66f-2913e013436e",
+								"36cabd22-0d20-39de-0e91-ecbeea161ed4"
+							]
+						}
+					]
+				},
+				{
+					"uuid": "ef3ce5aa-0d6d-aa7c-7950-f143956f00c2",
+					"isOpen": false,
+					"children": ["16540e50-cecb-8d9c-a5c0-45dee7fb0291", "feb872cb-86ca-1010-a072-3bb7de6397cf", "82cca465-9184-33d5-45e4-dace564ccbcf"]
+				},
+				{
+					"uuid": "e6277945-dbf2-5ae2-2aac-f335e8487b5b",
+					"isOpen": true,
+					"children": []
+				},
+				{
+					"uuid": "caa7862f-c464-5f2d-90b1-9ef0cff565f9",
+					"isOpen": true,
+					"children": []
+				}
+			]
+		}
+	]
+}

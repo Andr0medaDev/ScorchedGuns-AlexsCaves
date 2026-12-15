@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "scguns_alexscaves:block/chiseled_polymer_plate_block"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "scguns_alexscaves:block/cut_polymer_plate_slab"
+    },
+    "type=double": {
+      "model": "scguns_alexscaves:block/cut_polymer_plate"
+    },
+    "type=top": {
+      "model": "scguns_alexscaves:block/cut_polymer_plate_slab_top"
+    }
+  }
+}

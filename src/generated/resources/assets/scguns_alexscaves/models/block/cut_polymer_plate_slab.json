@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "scguns_alexscaves:block/cut_polymer_plate",
+    "side": "scguns_alexscaves:block/cut_polymer_plate",
+    "top": "scguns_alexscaves:block/cut_polymer_plate"
+  }
+}
